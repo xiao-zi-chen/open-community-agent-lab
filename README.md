@@ -20,6 +20,14 @@ python -m openlab.cli memory --min-gb 1.0
 
 The commands are read-only. `plan` prints suggested roles and commands. Execution stays an explicit human-controlled step.
 
+To start one reviewable Codex scout in a visible PowerShell window, use the guarded launcher after reviewing the prompt file.
+
+```powershell
+./scripts/run-visible-codex.ps1 -PromptFile prompts/scout.md
+```
+
+The launcher refuses to start below the memory floor, uses `gpt-6.3-astra` with `max` reasoning and the `fast` service tier, uses a read-only sandbox, and closes the window after a short result hold.
+
 ## Design goals
 
 1. Keep experiments small enough for a community member to reproduce.
