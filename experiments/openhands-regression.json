@@ -1,0 +1,27 @@
+{
+  "name": "openhands-regression-reproduction",
+  "target": "OpenHands/OpenHands",
+  "objective": "Create a small reproducible regression package for an agent workspace or evaluation issue.",
+  "steps": [
+    "Read the contribution guidance and current issue discussion.",
+    "Capture the environment and a minimal reproduction without secrets.",
+    "Add a focused regression test or documentation correction locally.",
+    "Run the smallest relevant test set and summarize resource use.",
+    "Prepare a maintainer-reviewable issue or draft PR description."
+  ],
+  "roles": [
+    "scout",
+    "reproducer",
+    "implementer",
+    "tester",
+    "reviewer",
+    "community-packager"
+  ],
+  "commands": [
+    "pytest -q",
+    "git diff --check"
+  ],
+  "memory_floor_gb": 1.0,
+  "output_dir": "artifacts/openhands-regression"
+}
+

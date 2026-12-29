@@ -1,0 +1,27 @@
+{
+  "name": "otel-schema-migration-reproduction",
+  "target": "open-telemetry/opentelemetry-collector",
+  "objective": "Reproduce one small help-wanted schema migration and document a reviewable test change.",
+  "steps": [
+    "Read the repository contribution guide and the selected issue context.",
+    "Record the base commit and the smallest failing or missing test.",
+    "Implement only the local test or migration required by the issue.",
+    "Run the target tests and write a short evidence summary.",
+    "Prepare an issue or draft PR description for human review."
+  ],
+  "roles": [
+    "scout",
+    "reproducer",
+    "implementer",
+    "tester",
+    "reviewer",
+    "community-packager"
+  ],
+  "commands": [
+    "go test ./...",
+    "git diff --check"
+  ],
+  "memory_floor_gb": 1.0,
+  "output_dir": "artifacts/otel-schema-migration"
+}
+
